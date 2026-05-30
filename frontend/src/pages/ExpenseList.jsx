@@ -6,7 +6,7 @@ import API from "../services/api";
 const ExpenseList = () => {
   const navigate = useNavigate();
   const [selectedIds, setSelectedIds] = useState([]);
-  const [sortOrder, setSortOrder] = useState(null);
+  const [sortOrder, setSortOrder] = useState(null); 
 
   // 🔹 Delete selected entries
   const handleDelete = async () => {
